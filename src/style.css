@@ -34,6 +34,6 @@ li i{
     @apply px-4 border-r-1 border-blue-900/20
 }
 .eventL{
-    @apply px-4 
+    @apply px-2
 }
 }
