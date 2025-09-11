@@ -13,27 +13,47 @@
   </style>
 </head>
 <body class="">
-  <div class="relative h-[600px] bg-cover" style="background-image: url(./src/assets/images/landingImage.png);">
+<div>
+  <div class="relative h-screen md:h-[550px] lg:h-[600px] bg-cover bg-center" style="background-image: url(./src/assets/images/landingImage.png);">
     
-    <div class="absolute top-0 left-0 w-full h-[600px] bg-black opacity-60 z-0"></div>
+    <div class="absolute top-0 left-0 w-full h-screen md:h-[550px] lg:h-[600px] bg-black opacity-60 z-0"></div>
     
-    <div class="flex relative z-[100] flex-row py-[20px] items-center justify-between px-[20px] border-b-1 border-white">
-      <div class="relative z-[100]">
-        <img class="w-[200.8021px]" src="./src/assets/images/UPenn-logo.svg" alt="University of Pennsylvania"/>
+    <div class="flex items-center justify-between py-5 px-5 border-b border-white relative z-[100]">
+  
+       <div class="block lg:hidden">
+          <i class="fas fa-search text-white text-xl"></i>
+       </div>
+
+
+      <div class="absolute left-1/2 transform -translate-x-1/2 lg:static lg:mx-30">
+          <img class="w-[200px]" src="./src/assets/images/UPenn-logo.svg" alt="University of Pennsylvania" />
       </div>
-      <div class="relative z-[100] flex flex-row justify-center gap-8 items-center ">
+
+  
+      <div class="flex items-center gap-4">
+   
+       <button class="block lg:hidden text-white text-2xl">
+          <i class="fas fa-bars"></i>
+      </button>
+
+    
+      <div class="hidden lg:flex flex-row justify-center gap-8 items-center">
         <div class="flex flex-row items-center gap-10">
-          <i class="fas fa-search text-white font-bold text-[20px]"></i>
-          <div class="flex flex-row items-center text-white font-semibold gap-3">
-            <p class="text-[14px]">RESOURCES</p>
-            <i class="fas fa-chevron-down text-[13px] "></i>
-          </div>
-          <button class="bg-primary text-white p-4 px-6 text-[14px] tracking-wider font-semibold hover:opacity-80" type="button">GIVE TO PENN</button>
+        <i class="fas fa-search text-white font-bold text-[20px]"></i>
+        <div class="flex flex-row items-center text-white font-semibold gap-3">
+          <p class="text-[14px]">RESOURCES</p>
+          <i class="fas fa-chevron-down text-[13px]"></i>
         </div>
-      </div>
+        <button class="bg-primary text-white p-4 px-6 text-[14px] font-semibold hover:opacity-80" type="button">
+          GIVE TO PENN
+        </button>
+         </div>
+       </div>
+     </div>
     </div>
 
-    <div class="relative z-[100] text-white px-6 py-4">
+
+    <div class="relative z-[100] hidden lg:block text-white px-6 py-4">
       <ul class="flex gap-6 font-medium justify-end items-center">
         <li><p>ACADEMICS<i class="fas fa-chevron-down"></i></p> <span>/</span></li>
         <li><p>ADMISSIONS & AID</p> <span>/</span></li>
@@ -44,16 +64,16 @@
       </ul>
     </div>
 
-    <div class="relative z-[100] px-6 pt-30 w-3/5">
-       <div class="group flex flex-col gap-4 text-white transition-all duration-300 ease-out hover:-translate-y-13">
+    <div class="relative z-[100] px-6 pt-30 w-5/5 lg:w-3/5">
+       <div class="group flex flex-col gap-4 text-white transition-all duration-300 ease-out lg:hover:-translate-y-13">
          <p class="uppercase text-[16px] font-semibold drop-shadow-lg">
           Health & Medicine
         </p>
-        <p class="text-[48px] font-medium drop-shadow-md w-9/9 leading-14 font-garmond">
+        <p class="text-[44px] md:text-[46px] lg:text-[48px] font-medium drop-shadow-md w-9/9 leading-14 font-garmond">
           Penn Dental on Cedar bridges medicine and dentistry, lightens ER demands
         </p>
         <div class="bg-[#818181] p-[2px] w-[40px]"></div>
-        <p class="text-[20px] opacity-0 group-hover:opacity-100 font-semibold transition-all duration-300 ease-out">
+        <p class="text-[16px] md:text-[18px] lg:text-[20px] opacity-100 lg:opacity-0 lg:group-hover:opacity-100 font-semibold transition-all duration-300 ease-out">
            Penn Dental Medicine at PHMC on Cedar is one of five community care
            programs the School of Dental Medicine operates. At Penn Dental on Cedar,
            part of the mission is to integrate dental and medical care
@@ -61,10 +81,11 @@
       </div>
     </div>
     <!-- Main content section -->
+  </div>
     
-    <div class="flex flex-row justify-between px-6 pt-15 pb-8">
+    <div class="flex flex-col-reverse items-center lg:flex-row justify-center lg:justify-between px-4 lg:px-6 pt-15 pb-8">
       <div class="flex flex-col items-start gap-1">
-        <p class="font-garmond text-[48px] font-medium text-secondary">News</p>
+        <p class="font-garmond text-[20px] lg:text-[48px] font-medium text-secondary">News</p>
          <div class="bg-[#818181] p-[2px] w-[38px]"></div>
       </div>
       <div>
@@ -92,15 +113,15 @@
     </div>
 
     <!-- Information section -->
-     <div class="py-6 flex  px-12 flex-col lg:flex-row items-start justify-center gap-4 w-full">
-        <div class="w-6/6 lg:w-3/6 border-l-2 border-gray-200 px-5 pb-20 flex flex-col items-center gap-3">
+     <div class="py-6 flex px-4 lg:px-12 flex-col md:flex-row lg:flex-row items-start justify-center gap-4 w-full">
+        <div class="w-6/6 lg:w-3/6 border-l-2 border-gray-200 px-5 pb-5 lg:pb-20 flex flex-col items-center gap-3">
           <img src="./src/assets/images/pollution.jpeg" alt="info1"/>
           <p class="text-primary font-medium text-[14px] uppercase hover:underline"><a>Health & medecine</a></p>
           <p class="text-secondary leading-8 font-garmond text-[28px] text-center underline  ">Exposure to air pollution worsens Alzheimer's disease</p>
           <div class="bg-blue-900/30 p-[2.3px] w-[20px] border-b-2 border-gray-200 mb-10"></div>
         </div>
-        <div class="w-3/6 space-x-2 space-y-2 border-l-2 border-gray-200">
-         <div class="grid grid-cols-2">
+        <div class="w-6/6 lg:w-3/6 space-x-1 lg:space-x-2 space-y-2 border-l-2 border-gray-200">
+         <div class="grid grid-cols-1 md:grid-cols-2">
           <div class="card">
              <img src="./src/assets/images/white.jpeg" alt="info1"/>
              <p class="cardHead"><a>Health & medecine</a></p>
@@ -133,13 +154,13 @@
      </div>
     <!-- Keeping food safe  -->
 
-    <div class="px-6 relative mt-14 mb-8 bg-[url(/src/assets/images/pad.jpeg)] h-[600px] bg-cover bg-center">
-       <div class="absolute p-2 w-2/5 bg-secondary text-white top-30 left-30">
+    <div class="px-6 relative mt-14 mb-40 lg:mb-8 bg-[url(/src/assets/images/pad.jpeg)] h-[600px] bg-cover bg-center">
+       <div class="absolute p-2 w-7/8 lg:w-2/5 bg-secondary text-white top-60 md:top-70 lg:top-30 left-6 md:left-12 lg:left-30">
          <div class="border-1 border-blue-900/60 px-4 py-10 flex flex-col items-center justify-center gap-4">
-            <p class="uppercase text-[14px] font-medium py-2">Health & Medicine</p>
-            <p class="font-garmond text-[32px] hover:underline font-medium">Keeping food safe and animals healthy</p>
+            <p class="uppercase text-[14px] font-medium py-2 text-center">Health & Medicine</p>
+            <p class="font-garmond text-[32px] text-center hover:underline font-medium">Keeping food safe and animals healthy</p>
             <div class="bg-blue-900/60 p-[2.3px] w-[20px]"></div>
-            <p class="text-center text-[16px] px-9">As part of the Pennsylvania Animal Diagnostic Laboratory System (PADLS), Penn Vet’s New Bolton Center helps to protect animals and humans from health threats and minimize agricultural economic loss.</p>
+            <p class="text-center text-[16px] px-2 lg:px-9">As part of the Pennsylvania Animal Diagnostic Laboratory System (PADLS), Penn Vet’s New Bolton Center helps to protect animals and humans from health threats and minimize agricultural economic loss.</p>
             <button class="p-5 mt-6 border-1 rounded-full px-14 uppercase font-medium border-blue-900/60 text-[12px] hover:bg-white transform transition-all duration-200 hover:text-primary" type="button" title="button">Learn More</button>
          </div>
        </div>
@@ -149,7 +170,7 @@
      
     <div class="flex flex-row justify-between px-[120px] pt-15 pb-8">
       <div class="flex flex-col items-start gap-1">
-        <p class="font-garmond text-[46px] font-medium text-secondary">Upcoming Events</p>
+        <p class="font-garmond text-[20px] lg:text-[46px] text-center font-medium text-secondary">Upcoming Events</p>
          <div class="bg-[#818181] p-[2px] w-[38px]"></div>
       </div>
       <div>
@@ -158,7 +179,7 @@
 
     <!-- Upcoming events section -->
 
-    <div class="px-[120px] grid grid-cols-3 gap-2 justify-center">
+    <div class="lg:px-[120px] flex space-x-4 overflow-x-auto py-4">
        <div class="event">
         <div class="relative">
           <img src="./src/assets/images/algo.jpeg" alt="event1">
@@ -209,29 +230,39 @@
     <!-- More event via -->
 
     <div class="px-[120px] py-12">
-      <p class="text-secondary hover:underline text-[12px] font-semibold">MORE EVENTS VIA PENN TODAY</p>
+      <p class="text-secondary hover:underline text-[15px] lg:text-[12px] text-center font-semibold">MORE EVENTS VIA PENN TODAY</p>
     </div>
 
     <!-- More events details -->
 
-    <div class="flex flex-row justify-center gap-10 items-center px-[120px]">
-       <div class="p-2 w-3/5 bg-secondary text-white top-30 left-30">
+    <div class="flex pb-12 flex-col md:flex-row justify-center gap-10 items-center md:px-[40px] lg:px-[120px]">
+       <div class="p-2 w-7/8 lg:w-3/5 bg-secondary text-white top-30 left-30">
          <div class="border-1 border-blue-900/60 px-4 py-10 flex flex-col items-center justify-center gap-4">
-            <p class="font-garmond text-[32px] hover:underline font-medium">Federal Government Updates</p>
+            <p class="font-garmond text-[32px] hover:underline font-medium md:py-2 lg:py-0 text-center">Federal Government Updates</p>
             <div class="bg-blue-900/60 p-[2.3px] w-[20px]"></div>
             <p class="text-center text-[16px] px-9">Penn is closely monitoring federal policy changes affecting institutions of higher education and academic health systems.</p>
             <button class="p-5 mt-6 border-1 rounded-full px-14 uppercase font-medium border-blue-900/60 text-[12px] hover:bg-white transform transition-all duration-200 hover:text-primary" type="button" title="button">Learn More</button>
          </div>
        </div>
-       <div class="p-2 w-3/5 bg-secondary text-white top-30 left-30">
+       <div class="p-2 w-7/8 lg:w-3/5 bg-secondary text-white top-30 left-30">
          <div class="border-1 border-blue-900/60 px-4 py-10 flex flex-col items-center justify-center gap-4">
-            <p class="font-garmond text-[32px] hover:underline font-medium">Title IX Compliance in Athletics</p>
+            <p class="font-garmond text-[32px] hover:underline font-medium text-center">Title IX Compliance in Athletics</p>
             <div class="bg-blue-900/60 p-[2.3px] w-[20px]"></div>
             <p class="text-center text-[16px] px-9">Thia is the Title Penn's Title IX Resolution with the U.S. Department of Education Office for Civil Rights systems here in federal policy</p>
             <button class="p-5 mt-6 border-1 rounded-full px-14 uppercase font-medium border-blue-900/60 text-[12px] hover:bg-white transform transition-all duration-200 hover:text-primary" type="button" title="button">Learn More</button>
          </div>
        </div>
     </div>
+
+  <!-- PennPriorities -->
+   <div class="bg-cover bg-center h-[400px]" style="background-image: url(./src/assets/images/blue.avif);">
+     <p>Penn Priorities</p>
+     <div class="bg-[#818181] p-[2px] w-[38px]"></div>
+     <p>A look at a few of our big picture priorities that improve Penn as we create knowledge to benefit the world.</p>
+     <div>
+
+     </div>
+   </div>
 
   </div>
 </body>
