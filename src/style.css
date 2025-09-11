@@ -31,6 +31,9 @@ li i{
     @apply text-secondary leading-8 font-garmond text-[14px] text-center
 }
 .event{
-    @apply text-white
+    @apply px-4 border-r-1 border-blue-900/20
+}
+.eventL{
+    @apply px-4 
 }
 }
