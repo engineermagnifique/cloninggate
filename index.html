@@ -4,33 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="/src/style.css" rel="stylesheet">
-  <title>Cloning Gate Exam Announcement</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  />
+  <title>University of Pennsylvania</title>
+  <style>
+  </style>
 </head>
-<body class="bg-gray-100 font-sans">
-  <div class="max-w-3xl mx-auto p-6">
-    <h1 class="text-4xl font-extrabold text-center text-red-900 mb-6">
-      Cloning Gate Exam in the Gym
-    </h1>
-    <div class="flex justify-center mb-6">
-      <img src="./src/assets/images/patient.jpg" 
-           alt="Gym exam illustration" 
-           class="rounded-2xl shadow-lg w-full max-w-md">
+<body class="">
+  <div class="relative h-[600px] bg-cover" style="background-image: url(./src/assets/images/landingImage.png);">
+    
+    <div class="absolute top-0 left-0 w-full h-[600px] bg-black opacity-60 z-0"></div>
+    
+    <div class="flex relative z-[100] flex-row py-[20px] items-center justify-between px-[20px] border-b-1 border-white">
+      <div class="relative z-[100]">
+        <img class="w-[200.8021px]" src="./src/assets/images/UPenn-logo.svg" alt="University of Pennsylvania"/>
+      </div>
+      <div class="relative z-[100] flex flex-row justify-center gap-8 items-center ">
+        <div class="flex flex-row items-center gap-10">
+          <i class="fas fa-search text-white font-bold text-[20px]"></i>
+          <div class="flex flex-row items-center text-white font-semibold gap-3">
+            <p class="text-[14px]">RESOURCES</p>
+            <i class="fas fa-chevron-down text-[13px] "></i>
+          </div>
+          <button class="bg-primary text-white p-4 px-6 text-[14px] tracking-wider font-semibold hover:opacity-80" type="button">GIVE TO PENN</button>
+        </div>
+      </div>
     </div>
-    <div class="bg-white p-6 rounded-2xl shadow-md">
-      <p class="text-lg text-gray-800 mb-4">
-        This page is dedicated to the upcoming <span class="font-semibold text-red-700">Cloning Gate Exam</span> which will take place in the Gym.
-      </p>
-      <p class="text-xl font-semibold text-gray-900">
-        📅 Date: Tomorrow
-      </p>
-      <p class="text-lg text-gray-700">
-        Please prepare accordingly and be on time.
-      </p>
+
+    <div class="relative z-[100] text-white px-6 py-4">
+      <ul class="flex gap-6 font-medium justify-end items-center">
+        <li><p>ACADEMICS<i class="fas fa-chevron-down"></i></p> <span>/</span></li>
+        <li><p>ADMISSIONS & AID</p> <span>/</span></li>
+        <li><p>ATHLETICS</p><span>/</span></li>
+        <li><p>RESEARCH & INNOVATION<i class="fas fa-chevron-down"></i></p><span>/</span></li>
+        <li><p>LIFE AT PEN<i class="fas fa-chevron-down"></i></p><span>/</span></li>
+        <li><p>ABOUT</p><i class="fas fa-chevron-down"></i></li>
+      </ul>
     </div>
-    <div class="mt-6 text-center">
-      <span class="inline-block bg-red-900 text-white px-6 py-2 rounded-full shadow-md text-lg font-medium">
-        Upcoming Event
-      </span>
+
+    <div class="relative z-[100] px-6 py-4 w-3/5">
+      <div class="group flex flex-col gap-4 text-white">
+        <p class="uppercase text-[16px] font-semibold drop-shadow-lg">Health & Medicine</p>
+        <p class="text-[35px] font-bold drop-shadow-md">Penn Dental on Cedar bridges medicine and dentistry, lightens ER demands</p>
+        <div class="bg-[#818181] p-[2px] w-[40px]"></div>
+        <p class="text-[21px] font-semibold">Penn Dental Medicine at PHMC on Cedar is one of five community care programs the School of Dental Medicine operates. At Penn Dental on Cedar, part of the mission is to integrate dental and medical care</p>
+      </div>
     </div>
   </div>
 </body>

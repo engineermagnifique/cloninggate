@@ -1,1 +1,22 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #990000;
+  --color-secondary: #011f5b;
+  --color-back: #94a0b8;
+}
+
+@layer utilities {
+li{
+    @apply flex pb-2 flex-row items-center gap-4 text-[14px] 
+}
+li p{
+    @apply flex items-center gap-4 hover:border-b-4 hover:border-amber-400
+}
+li span{
+    @apply text-[#bbb] font-bold
+}
+li i{
+    @apply text-[18px]
+}
+}
