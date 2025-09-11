@@ -7,6 +7,10 @@
    --font-roboto: "Roboto", sans-serif; 
   --font-garmond:"EB+Garamond", serif;
 }
+@layer components {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }}
 
 @layer utilities {
 li{
@@ -31,7 +35,7 @@ li i{
     @apply text-primary font-medium text-[14px] uppercase hover:underline
 }
 .cardDetails{
-    @apply text-secondary leading-8 font-garmond text-[14px] text-center
+    @apply text-secondary leading-8 font-garmond text-[15px] text-center
 }
 .event{
     @apply min-w-[400px] px-6 lg:px-4 border-r-1 border-blue-900/20
