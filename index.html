@@ -62,14 +62,70 @@
     </div>
     <!-- Main content section -->
     
-    <div class="flex flex-row justify-between px-6 pt-15">
-      <div class="">
-        
+    <div class="flex flex-row justify-between px-6 pt-15 pb-8">
+      <div class="flex flex-col items-start gap-1">
+        <p class="font-garmond text-[48px] font-medium text-secondary">News</p>
+         <div class="bg-[#818181] p-[2px] w-[38px]"></div>
       </div>
       <div>
+        <div class="relative w-64">
+
+         <select 
+           title="selection" 
+           class="appearance-none w-full outline-none px-4 py-2 border-b border-gray-300 rounded-lg text-gray-700 focus:ring-2 focus:ring-[#bbb] focus:border-blue-500 cursor-pointer"
+        >  
+          <option selected disabled hidden><p class="text-secondary text-[30px] font-garmond">Topics</p></option>
+
+          <option class="text-[#bbb] font-semibold">Featured</option>
+
+          <option>Humana arts</option>
+          <option>Social science</option>
+          <option>Business & laws</option>
+        </select>
+
+        <span class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gray-500">
+            <i class="fa-solid fa-chevron-down"></i>
+       </span>
+      </div>
 
       </div>
     </div>
+
+    <!-- Information section -->
+     <div class="py-6 flex  px-12 flex-col lg:flex-row items-start justify-center gap-4 w-full">
+        <div class="w-6/6 lg:w-3/6 border-l-2 border-gray-200 px-5 pb-20 flex flex-col items-center gap-3">
+          <img src="./src/assets/images/pollution.jpeg" alt="info1"/>
+          <p class="text-primary font-medium text-[14px] uppercase hover:underline"><a>Health & medecine</a></p>
+          <p class="text-secondary leading-8 font-garmond text-[28px] text-center underline  ">Exposure to air pollution worsens Alzheimer's disease</p>
+          <div class="bg-blue-900/30 p-[2.3px] w-[20px] border-b-2 border-gray-200 mb-10"></div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 w-3/6 space-x-2 space-y-2">
+           <div class="card">
+             <img src="./src/assets/images/white.jpeg" alt="info1"/>
+             <p class="cardHead"><a>Health & medecine</a></p>
+             <p class="cardDetails">White coat ceremonies: A professional milestone</p>
+             <div class="bg-blue-900/30 p-[2.3px] w-[20px]"></div>
+           </div>
+           <div class="card">
+             <img src="./src/assets/images/nature.jpeg" alt="info1"/>
+             <p class="cardHead"><a>Health & medecine</a></p>
+             <p class="cardDetails">A new way to guide light, undeterred</p>
+             <div class="bg-blue-900/30 p-[2.3px] w-[20px]"></div>
+           </div>
+           <div class="card">
+             <img src="./src/assets/images/kane.jpeg" alt="info1"/>
+             <p class="cardHead"><a>Health & medecine</a></p>
+             <p class="cardDetails">Charles kane to receive Lorentz Model</p>
+             <div class="bg-blue-900/30 p-[2.3px] w-[20px]"></div>
+           </div>
+           <div class="card">
+             <img src="./src/assets/images/cancer.jpeg" alt="info1"/>
+             <p class="cardHead"><a>Health & medecine</a></p>
+             <p class="cardDetails">Pioneering strategy may keep breast cancer from coming back</p>
+             <div class="bg-blue-900/30 p-[2.3px] w-[20px]"></div>
+           </div>
+        </div>
+     </div>
 
   </div>
 </body>
