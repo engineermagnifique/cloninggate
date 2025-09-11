@@ -14,9 +14,9 @@
 </head>
 <body class="">
 <div>
-  <div class="relative h-screen md:h-[550px] lg:h-[600px] bg-cover bg-center" style="background-image: url(./src/assets/images/landingImage.png);">
+  <div class="relative h-auto md:h-[550px] lg:h-[600px] bg-cover bg-center" style="background-image: url(./src/assets/images/landingImage.png);">
     
-    <div class="absolute top-0 left-0 w-full h-screen md:h-[550px] lg:h-[600px] bg-black opacity-60 z-0"></div>
+    <div class="absolute top-0 left-0 w-full inset-0 bg-black opacity-60 z-0"></div>
     
     <div class="flex items-center justify-between py-5 px-5 border-b border-white relative z-[100]">
   
@@ -255,49 +255,171 @@
     </div>
 
   <!-- PennPriorities -->
-   <div class="bg-cover bg-center mt-10 flex flex-col gap-4 items-center h-[700px]" style="background-image: url(./src/assets/images/blue.avif);">
-     <p class="text-white font-garmond pt-40 text-[49px] text-center">Penn Priorities</p>
+   <div class="bg-cover bg-center mt-10 flex flex-col gap-4 items-center h-[750px] lg:h-[700px]" style="background-image: url(./src/assets/images/blue.avif);">
+     <p class="text-white font-garmond pt-20 lg:pt-40 text-[49px] text-center">Penn Priorities</p>
      <div class="bg-[#818181] p-[2px] w-[38px]"></div>
-     <p class="text-white text-[21px] w-5/11 text-center">A look at a few of our big picture priorities that improve Penn as we create knowledge to benefit the world.</p>
+     <p class="text-white text-[21px] w-8/9 lg:w-5/11 text-center">A look at a few of our big picture priorities that improve Penn as we create knowledge to benefit the world.</p>
    </div>
-   <div class="flex relative -top-60 flex-row items-center gap-25 scrollbar-hide overflow-x-auto justify-center">
-         <div class="min-w-[800px] relative">
+   <div class="flex relative -top-90 lg:-top-70 flex-row items-center gap-25 scrollbar-hide overflow-x-auto justify-center">
+         <div class="min-w-[380px] lg:min-w-[800px] relative">
+            <img class="object-fit" src="./src/assets/images/research.jpeg" alt="Image1"/>
+            <div class="bg-white flex flex-row items-center absolute bottom-0 left-0">
+              <p class="p-4 text-secondary text-[17px] font-medium">Penny Forward</p>
+              <i class="fas fa-chevron-right p-6 bg-primary text-white"></i>
+            </div>
+         </div>
+         <div class="min-w-[380px] lg:min-w-[800px] relative">
             <img class="object-fit" src="./src/assets/images/must.jpeg" alt="Image1"/>
             <div class="bg-white flex flex-row items-center absolute bottom-0 left-0">
               <p class="p-4 text-secondary text-[17px] font-medium">Penny Forward</p>
               <i class="fas fa-chevron-right p-6 bg-primary text-white"></i>
             </div>
          </div>
-         <div class="min-w-[800px] relative">
+         <div class="min-w-[380px] lg:min-w-[800px] relative">
             <img class="object-fit" src="./src/assets/images/must.jpeg" alt="Image1"/>
             <div class="bg-white flex flex-row items-center absolute bottom-0 left-0">
               <p class="p-4 text-secondary text-[17px] font-medium">Penny Forward</p>
               <i class="fas fa-chevron-right p-6 bg-primary text-white"></i>
             </div>
          </div>
-         <div class="min-w-[800px] relative">
-            <img class="object-fit" src="./src/assets/images/must.jpeg" alt="Image1"/>
-            <div class="bg-white flex flex-row items-center absolute bottom-0 left-0">
-              <p class="p-4 text-secondary text-[17px] font-medium">Penny Forward</p>
-              <i class="fas fa-chevron-right p-6 bg-primary text-white"></i>
-            </div>
-         </div>
+         <i class="fas fa-chevron-right absolute right-6 p-6 items-center border-2 text-gray-500 hover:bg-white rounded-full border-gray-500"></i>
+         <i class="fas fa-chevron-left absolute left-6 p-6 border-2 rounded-full text-gray-500 hover:bg-white border-gray-500"></i>
    </div>
-   <div class="flex -mt-50 pb-15 flex-row items-center justify-center gap-10">
-      <div class="w-[14px] h-[14px] rounded-full bg-primary/70"></div>
-      <div class="w-[10px] h-[10px] rounded-full bg-primary"></div>
-      <div class="w-[10px] h-[10px] rounded-full bg-primary"></div>
-      <div class="w-[10px] h-[10px] rounded-full bg-primary"></div>
-      <div class="w-[10px] h-[10px] rounded-full bg-primary"></div>
+   <div class="flex relative -top-22 lg:static  -mt-50 pb-15 flex-row items-center justify-center gap-10">
+      <div class="w-[14px] h-[14px] rounded-full bg-white/70 lg:bg-primary/70"></div>
+      <div class="w-[10px] h-[10px] rounded-full bg-white lg:bg-primary"></div>
+      <div class="w-[10px] h-[10px] rounded-full bg-white lg:bg-primary"></div>
+      <div class="w-[10px] h-[10px] rounded-full bg-white lg:bg-primary"></div>
+      <div class="w-[10px] h-[10px] rounded-full bg-white lg:bg-primary"></div>
    </div>
 
+
   <!-- //Stay Connected  -->
-   <div class="flex flex-col-reverse items-center lg:flex-row justify-center lg:justify-between px-4 lg:px-6 pt-15 pb-8">
-      <div class="flex flex-col items-start gap-1">
-        <p class="font-garmond text-[20px] lg:text-[48px] font-medium text-secondary">News</p>
-         <div class="bg-[#818181] p-[2px] w-[38px]"></div>
+   <div class="flex flex-row items-center lg:flex-row justify-center">
+      <div class="flex flex-col items-center gap-1">
+        <p class="font-garmond text-[20px] lg:text-[48px] font-medium text-secondary">Stay Connected</p>
+         <div class="bg-[#818181] p-[2px] w-[48px] mb-12"></div>
       </div>
     </div>
+
+    <!-- //Stay connected info -->
+     <div class="flex gap-7 overflow-x-auto lg:gap-10 justify-center mt-10">
+      
+      <div class=" relative px-6 group min-w-[350px] lg:min-w-[380px] h-[392px] bg-cover bg-center pt-25  text-white font-[500]" style="background-image: url('/src/assets/images/sheerpool-sq.png');">
+        <div class="absolute inset-0 bg-[#990000] opacity-80 hidden group-hover:block"></div>
+        <p class="relative z-10 hidden  group-hover:block">Sheerr Pool at the Pottruck Center reopened this summer after a yearlong renovation. The new features and improvements have made the pool safer and more accessible. Swim lessons and other programming have now returned with the fall semester.
+        </p>
+
+        <div class="relative z-10 gap-2 items-center mt-4 hidden group-hover:flex">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram-icon lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          <p class="text-[12px] font-[500]">@UOFPENN</p>
+        </div>
+      </div>
+
+    
+      <div class=" relative px-6 group min-w-[350px] lg:w-[380px] h-[392px] bg-[#011f5b]   pt-25  text-white font-[500]" ">
+        <p class="relative z-10">
+          When Little Dove sat down mid-walk, her owner, Elizabeth Mauldin, a dermatopathologist at @PennVetSchool, knew something was off. What followed was a swift, coordinated response from a veterinary team whose skill and care gave the rescue dog a second chance.
+
+        </p>
+
+        <div class="relative z-10 gap-2 items-center mt-4  flex">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram-icon lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          <p class="text-[12px] font-[500]">@UOFPENN</p>
+        </div>
+      </div>
+
+
+      <div class=" relative group min-w-[350px] lg:w-[380px] h-[392px] bg-cover bg-center  px-6 pt-25  text-white font-[500]" style="background-image: url('./src/assets/images/youmakecampuswhole-sq.png">
+        <div class="absolute inset-0 bg-[#990000] opacity-80 hidden group-hover:block"></div>
+        <p class="relative z-10 hidden  group-hover:block">Sheerr Pool at the Pottruck Center reopened this summer after a yearlong renovation. The new features and improvements have made the pool safer and more accessible. Swim lessons and other programming have now returned with the fall semester.
+        </p>
+
+        <div class="relative z-10 gap-2 items-center mt-4 hidden group-hover:flex">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram-icon lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          <p class="text-[12px] font-[500]">@UOFPENN</p>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-row items-center justify-center py-10 gap-4 text-md text-secondary">
+        <i class="fa-brands fa-instagram border-2 p-3 border-blue-900/20 rounded-full"></i>
+        <i class="fa-brands fa-facebook-f border-2 p-3 border-blue-900/20 rounded-full"></i>
+        <i class="fa-brands fa-threads border-2 p-3 border-blue-900/20 rounded-full"></i>
+        <i class="fa-brands fa-flickr border-2 p-3 border-blue-900/20 rounded-full"></i>
+        <i class="fa-brands fa-youtube border-2 p-3 border-blue-900/20 rounded-full"></i>
+        <i class="fa-brands fa-linkedin-in border-2 p-3 border-blue-900/20 rounded-full"></i>
+      </div>
+      
+       <div class="bg-secondary h-auto py-17 text-white flex flex-col items-center justify-center">
+        <p class="text-center w-6/7 font-garmond text-[30px] py-4">Equal Opportunity and Nondiscrimination at Penn</p>
+        <p class="text-center w-6/7 px-7 text-[16px] font-medium">The University of Pennsylvania seeks talented students, faculty, and staff with a wide variety of backgrounds, experiences, and perspectives. The University of Pennsylvania does not discriminate on the basis of race, color, sex, sexual orientation, religion, creed, national origin (including shared ancestry or ethnic characteristics), citizenship status, age, disability, veteran status or any other class protected under applicable federal, state, or local law in the administration of its admissions, financial aid, educational or athletic programs, or other University-administered programs or in its employment practices. Questions or complaints regarding this policy should be directed to the executive director of the Office of Equal Opportunity Programs; Franklin Building, 3451 Walnut Street, Suite 421, Philadelphia, PA 19104-6106; or (215) 898-6993.</p>
+        <button class="p-5 mt-8 border-1 rounded-full px-14 uppercase font-medium border-blue-900/60 text-[12px] hover:bg-white transform transition-all duration-200 hover:text-primary" type="button" title="button">Nondiscrimination Statement</button>
+       </div>
+      
+      <div class="bg-cover relative z-0 bg-center h-auto" style="background-image: url(./src/assets/images/footer-16.png);">
+  
+       <div class="absolute top-0 left-0 w-full h-full inset-0 bg-secondary/80 z-10"></div>
+      <div class="flex flex-col px-20 py-30 justify-between">
+       <div class="relative z-20 grid grid-cols-3 gap-10 items-start justify-between p-6">
+         <div class="text-white flex flex-col font-medium items-start gap-4">
+          <img class="w-[200px]" src="./src/assets/images/UPenn-logo.svg" alt="logo"/>
+          <p>Philadelphia, PA 19104</p>
+          <p class="mb-10">Telephone: <span class="text-[#7da8d0]">(215) 898-5000</span></p>
+          <p>CONTACT US</p>
+          <p>MAPS</p>
+          <p>PARKING</p>
+       </div>
+
+       <div class="text-white flex flex-col item-start gap-6">
+         <p class="font-garmond px-5  capitalize italic">NAVIGATE</p>
+         <p class="px-4">Alumni</p>
+         <p class="px-4">Athletics</p>
+         <p class="px-4">Belonging</p>
+         <p class="px-4">Health Care</p>
+         <p class="px-4">Libraries</p>
+         <p class="px-4">Online Learning</p>
+         <p class="px-4">Penn Global</p>
+      </div>
+
+    <div class="text-white">
+      <p class="font-bold text-[28px]">Penn's Heritage</p>
+      <p class="italic font-normal w-6/7">
+        As America’s first university, Penn has a history that dates back to
+        1740 and shares many ties with the colonial city of Philadelphia and
+        the birth of our nation.
+      </p>
+      <button
+        class="p-5 mt-8 border rounded-full px-14 uppercase font-medium border-white text-[12px] hover:bg-white transform transition-all duration-200 hover:text-secondary"
+        type="button"
+        title="button"
+      >
+        Our History
+      </button>
+    </div>
+  </div>
+  </div>
+   <div class="flex flex-row px-20 py-6 z-30 relative bg-transparent text-white">
+  
+  <div class="flex flex-row w-5/9 gap-2 items-center z-40">
+    <div class="flex flex-row gap-2 items-center cursor-pointer hover:text-gray-300">
+      <i class="fas fa-arrow-up p-6 border border-white"></i>
+      <p class="font-semibold">BACK TO TOP</p>
+    </div>
+  </div>
+
+  <div class="flex flex-row items-center gap-7 text-[14px] font-medium uppercase flex-wrap justify-start text-sm z-40">
+    <p class="cursor-pointer hover:text-gray-300">Disclaimer</p><span>|</span>
+    <p class="cursor-pointer hover:text-gray-300">Emergency Services</p><span>|</span>
+    <p class="cursor-pointer hover:text-gray-300">Nondiscrimination</p><span>|</span>
+    <p class="cursor-pointer hover:text-gray-300">Privacy Policy</p><span>|</span>
+    <p class="cursor-pointer hover:text-gray-300">Report Accessibility Issues and Get Help</p>
+    <p class="cursor-pointer hover:text-gray-300">Report Accessibility Issues and Get Help</p>
+  </div>
+</div>
+
+</div>
+
+
   </div>
 </body>
 </html>
