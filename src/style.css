@@ -22,12 +22,15 @@ li i{
     @apply text-[18px]
 }
 .card{
-    @apply border-b-1 border-l-1 border-gray-200 px-3 flex flex-col items-center gap-2 mb-4 pb-6
+    @apply border-b-1 border-r-2 border-gray-200 px-3 flex flex-col items-center gap-2 mb-4 pb-6
 }
 .cardHead{
     @apply text-primary font-medium text-[14px] uppercase hover:underline
 }
 .cardDetails{
     @apply text-secondary leading-8 font-garmond text-[14px] text-center
+}
+.event{
+    @apply text-white
 }
 }
